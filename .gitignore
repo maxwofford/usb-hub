@@ -1,0 +1,11 @@
+# KiCad
+*.lck
+.history/
+*-backups/
+
+# Generated files
+*-cache.lib
+*.bak
+*~
+_autosave-*
+fp-info-cache
